@@ -1,0 +1,11 @@
+{
+	"id": "pretty-prompter",
+	"name": "Pretty Prompter",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "An Obsidian plugin to help you write better prompts.",
+	"author": "Jules",
+	"authorUrl": "https://github.com/jules-agent",
+	"fundingUrl": "https://obsidian.md/pricing",
+	"isDesktopOnly": false
+}
